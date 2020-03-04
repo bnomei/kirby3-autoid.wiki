@@ -1,4 +1,4 @@
-**Store a single reference to a File from another Page**
+## Store a single reference to a File from another Page
 
 ```yaml
 download:
@@ -11,7 +11,7 @@ download:
     value: "{{ file.autoid }}"
 ```
 
-**Store multiple references to child Pages**
+## Store multiple references to child Pages
 
 ```yaml
 special:
@@ -24,7 +24,7 @@ special:
     value: "{{ page.autoid }}"
 ```
 
-**Store multiple references to StructureObjects from a different Field from another Page**
+## Store multiple references to StructureObjects from a different Field from another Page
 
 **Page 'a'**
 ```yaml
