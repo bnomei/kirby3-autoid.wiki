@@ -23,3 +23,10 @@ $autoid = \Bnomei\AutoID::generate(); // null | string
 // or
 $autoid = autoid();
 ```
+
+### Settings
+
+| bnomei.autoid.            | Default        | Description               |            
+|---------------------------|----------------|---------------------------|
+| generator | callback | alphanumeric hash value generator (~2.8 trillion possibilites) |
+| generator.break | `42` | try max n-times to generate and verify uniqueness of hash |
