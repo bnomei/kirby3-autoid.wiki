@@ -1,0 +1,3 @@
+- unzip [master.zip](https://github.com/bnomei/kirby3-autoid/archive/master.zip) as folder `site/plugins/kirby3-autoid` or
+- `git submodule add https://github.com/bnomei/kirby3-autoid.git site/plugins/kirby3-autoid` or
+- `composer require bnomei/kirby3-autoid`
