@@ -14,7 +14,7 @@ return [
 ];
 ```
 
-**Get a new AutoID value not in use yet**
+### Get a new AutoID value not in use yet
 
 In some edgecases you might need to get an AutoID manually but usually the hooks registered by the plugin will take care of everything on their own.
 
