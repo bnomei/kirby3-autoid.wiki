@@ -1,1 +1,1 @@
-- sqlite db php driver
+- sqlite db php driver. see https://github.com/bnomei/kirby3-autoid/issues/39
