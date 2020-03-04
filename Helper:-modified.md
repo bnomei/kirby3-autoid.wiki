@@ -11,5 +11,6 @@ Kirby will retrieve the modified timestamp for all files in a collection in read
 ```php
 // collection object
 $modified = modified(site()->pages()->index()); // null or int
+```
 
 > If available this helper is used in the [Lapse plugin](https://github.com/bnomei/kirby3-lapse) to make it blazing fast.
