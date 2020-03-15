@@ -25,7 +25,7 @@ Right after creating a Page/File programmatically the `$object->autoid()->value(
 
 ```php
 $page = $parent->createChild($yourProps);
-// autoid will not find drafts, so make it unlisted/listed
+// autoid()-helper will not find drafts, so make it unlisted/listed
 $page = $page->changeStatus('unlisted');
 // return page.create:after but not [=> autoid => $page->update(...)] 
 $willBeEmpty = $page->autoid()->value(); 
