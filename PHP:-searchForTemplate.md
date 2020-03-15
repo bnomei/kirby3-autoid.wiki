@@ -9,7 +9,7 @@ $allEvents = site()->index()->filterBy('template', 'event');
 $eventCollection = site()->searchForTemplate('event');
 
 // or starting from a different root
-$eventCollection = page('hawaii/music')->searchForTemplate('event');
+$eventFilesCollection = page('hawaii/music')->searchForTemplate('event');
 ```
 
 ### File Template
@@ -20,5 +20,5 @@ $eventCollection = page('hawaii/music')->searchForTemplate('eventfile');
 ### Structure Object
 ```php
 // use hardcoded string 'structureobject'
-$eventCollection = page('hawaii/music')->searchForTemplate('structureobject');
+$eventStructureObjectsCollection = page('hawaii/music')->searchForTemplate('structureobject');
 ```
