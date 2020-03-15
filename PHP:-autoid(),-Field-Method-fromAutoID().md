@@ -29,16 +29,12 @@ $page = $parent->createChild($yourProps);
 $page = $page->changeStatus('unlisted');
 // return page.create:after but not [=> autoid => $page->update(...)] 
 $willBeEmpty = $page->autoid()->value(); 
-// but
-$autoid = autoid($page->id())->autoid()->value();
-// or
+// but this will work
 $autoid = autoid($page)->autoid()->value();
 
 $file = $page->createFile($yourFileProps);
 $willBeEmpty = $file->autoid()->value();
-// but
-$autoidOfFile = autoid($file->id())->autoid()->value();
-// or
+// but this will work
 $autoidOfFile = autoid($file)->autoid()->value();
 ```
 
