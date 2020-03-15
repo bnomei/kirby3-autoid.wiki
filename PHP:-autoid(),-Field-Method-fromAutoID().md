@@ -28,16 +28,16 @@ $page = $parent->createChild($yourProps);
 // return page.create:after but not [=> autoid => $page->update(...)] 
 $willBeEmpty = $page->autoid()->value(); 
 // but
-$autoid = autoid($page->id());
+$autoid = autoid($page->id())->autoid()->value();
 // or
-$autoid = autoid($page);
+$autoid = autoid($page)->autoid()->value();
 
 $file = $page->createFile($yourFileProps);
 $willBeEmpty = $file->autoid()->value();
 // but
-$autoidOfFile = autoid($file->id());
+$autoidOfFile = autoid($file->id())->autoid()->value();
 // or
-$autoidOfFile = autoid($file);
+$autoidOfFile = autoid($file)->autoid()->value();
 ```
 
 > ATTENTION: This only works in version 2 of this plugin.
