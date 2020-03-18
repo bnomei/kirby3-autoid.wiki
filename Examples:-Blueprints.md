@@ -1,6 +1,6 @@
 ## Store a single reference to a File from another Page
 
-If you retrieve the AutoID value for Page- or File-Objects using the Method in uppercase `->AUTOID()` is recommended since it ensures the object is indexed. Using the lowercase version will just read the field value.
+If you retrieve the AutoID value for Page- or File-Objects using the Method in uppercase `->AUTOID()` is a little bit slower in the panel but recommended since it ensures the object is indexed. Using the lowercase version will just read the field value but is faster if you have queries with lots of results.
 
 ```yaml
 download:
