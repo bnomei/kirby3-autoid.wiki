@@ -1,5 +1,7 @@
 ## Store a single reference to a File from another Page
 
+If you retrieve the AutoID value for Page- or File-Objects using the Method in uppercase `->AUTOID()` is recommended since it ensures the object is indexed. Using the lowercase version will just read the field value.
+
 ```yaml
 download:
   label: File from Download
@@ -8,7 +10,7 @@ download:
   query:
     fetch: page("downloads").files
     text: "{{ file.filename }}"
-    value: "{{ file.autoid }}"
+    value: "{{ file.AUTOID }}" # uppercase is recommended
 ```
 
 ## Store multiple references to child Pages
@@ -21,7 +23,7 @@ special:
   query:
     fetch: page.children.filterBy("template", "special")
     text: "{{ page.title }}"
-    value: "{{ page.autoid }}"
+    value: "{{ page.AUTOID }}" # uppercase is recommended
 ```
 
 ## Store multiple references to StructureObjects from a different Field from another Page
@@ -49,7 +51,7 @@ category:
   query:
     fetch: page('a').categories.toStructure
     text: "{{ structureItem.title }}"
-    value: "{{ structureItem.autoid }}"
+    value: "{{ structureItem.autoid }}" # lowercase only for structures
 ```
 
 > TIP: This works from structures defined in the site blueprint as well (since v2.2.0).
