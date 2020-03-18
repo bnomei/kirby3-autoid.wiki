@@ -31,11 +31,15 @@ $page = $page->changeStatus('unlisted');
 $willBeEmpty = $page->autoid()->value(); 
 // but this will work
 $autoid = autoid($page)->autoid()->value();
+// this as well
+$autoid = $page->AUTOID();
 
 $file = $page->createFile($yourFileProps);
 $willBeEmpty = $file->autoid()->value();
 // but this will work
 $autoidOfFile = autoid($file)->autoid()->value();
+// this as well
+$autoid = $file->AUTOID();
 ```
 
 > ATTENTION: This only works in version 2 of this plugin.
