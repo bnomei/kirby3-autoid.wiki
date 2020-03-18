@@ -1,3 +1,15 @@
+## AutoID of Page/File-Object in PHP
+
+```php
+// form field will only read value
+$autoid = $page->autoid()->value();
+
+// RECOMMENDED
+// but using the page method makes sure 
+// the object has been indexed
+$autoid = $page->AUTOID();
+```
+
 ## Find Page/File-Object in PHP
 
 ```php
