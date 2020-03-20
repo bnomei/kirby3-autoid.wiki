@@ -1,0 +1,1 @@
+The AutoID plugin will automatically use `bolt()` from the [Bolt Plugin](https://github.com/bnomei/kirby3-bolt) if you have it installed as well. Please familiarize yourself with the of performance implications this might cause.
