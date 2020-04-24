@@ -55,3 +55,6 @@ category:
 ```
 
 > TIP: This works from structures defined in the site blueprint as well (since v2.2.0).
+
+## Preview in Structure Field
+To display the `text` in structure instead of the AutoID `value` you can install the [Previews Plugin](https://github.com/sylvainjule/kirby-previews) which will work without further configuration.
