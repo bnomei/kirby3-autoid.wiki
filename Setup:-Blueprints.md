@@ -1,4 +1,4 @@
-Add a Field named `autoid` with type `hidden` to your Page or File blueprints. Also set `translate: false` unless you need different autoids for different languages. More examples can be found [here](https://github.com/bnomei/kirby3-autoid/tree/master/blueprints).
+Add a Field named `autoid` with type `hidden` to your Page or File blueprints. Also set `translate: false` unless you need different autoids for different languages. More examples can be found [here](https://github.com/bnomei/kirby3-autoid/wiki/Examples:-Blueprints).
 
 ```yaml
  content:
