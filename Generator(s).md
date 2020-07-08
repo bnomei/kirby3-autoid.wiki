@@ -3,7 +3,7 @@ You can set a different Generator or define your own using the `bnomei.autoid.ge
 **site/config/config.php**
 ```php
 return [
-    'bnomei.autoid.generator' => function () {
+    'bnomei.autoid.generator.fn' => function () {
         // override with custom callback if needed
         return (new \Bnomei\TokenGenerator())->generate();
         // return (new \Bnomei\IncrementingGenerator(0))->generate();
@@ -28,5 +28,5 @@ $autoid = autoid();
 
 | bnomei.autoid.            | Default        | Description               |            
 |---------------------------|----------------|---------------------------|
-| generator | callback | alphanumeric hash value generator (~2.8 trillion possibilites) |
+| generator.fn | callback | alphanumeric hash value generator (~2.8 trillion possibilites) |
 | generator.break | `42` | try max n-times to generate and verify uniqueness of hash |
