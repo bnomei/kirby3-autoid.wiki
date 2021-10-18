@@ -58,3 +58,6 @@ category:
 
 ## Preview in Structure Field
 To display the `text` in structure instead of the AutoID `value` you can install the [Previews Plugin](https://github.com/sylvainjule/kirby-previews) which will work without further configuration.
+
+## Performance
+When using a lot of pages within a multiselect field you might need to add some form of caching. An example can be found in the [kirby forum](https://forum.getkirby.com/t/help-needed-troubleshooting-slow-panel-query-multiselect-field/23685/8?u=bnomei)
